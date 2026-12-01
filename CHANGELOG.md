@@ -56,3 +56,4 @@
 - 2026-11-28  ongoing work
 - 2026-11-29  ongoing work
 - 2026-11-30  ongoing work
+- 2026-12-01  ongoing work
